@@ -1,6 +1,7 @@
 ## Inspiration
 
-Jeu de carte : Magic et Heartstone Système de generation et obtention des carte : Diablo
+Jeu de carte : Magic et Heartstone 
+Système de generation et obtention des carte : Diablo
 
 ## Background
 
