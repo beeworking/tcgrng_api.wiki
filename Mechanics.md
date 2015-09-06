@@ -13,7 +13,7 @@ Pour finir son tour, le joueur ne devra pas disposé de plus de 8 cartes en main
 
 * Un joueur ne pourra pas avoir plus de 8 cartes en main à la fin de son tour(sauf effet contredisant cette régle). 
 
-s* Un joueur peut se défausser de carte à tout moment.
+* Un joueur peut se défausser de carte à tout moment.
 
 # Board
 
